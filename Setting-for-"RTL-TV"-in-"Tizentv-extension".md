@@ -7,9 +7,8 @@ Connect to RTL TV using SDB(Smart Development Bridge)
 
 ## Setting in VS Code
 ### Add "tizentv.portForward" to "settings.json"
-
 > - Short cut: ctrl + ,
-> - Command Palette: Preferences: Open User Settings (JSON)
+> - Command Palette: "Preferences: Open User Settings (JSON)"
 
 - Open settings.json
 
@@ -19,5 +18,28 @@ Connect to RTL TV using SDB(Smart Development Bridge)
 
 ![image-2023-10-24_16-9-4](https://github.com/Samsung/vscode-extension-tizentv/assets/1733182/c8b2fff0-7eda-44ef-ba22-5b06712661b0)
 
+### Select a "RTL TV Target Device Address"
 
+- Run "Tizen TV: Set Target Device Address" command
+> Command Palette: "Tizen TV: Set Target Device Address"
 
+![image-2023-10-24_16-12-59](https://github.com/Samsung/vscode-extension-tizentv/assets/1733182/fe3d67fd-2279-4cd7-ba1d-6caaacd528e4)
+
+- Select "RTL TV" among the SDB connected devices
+> Please note that, If RTL TV is connected in advance, It will be shown to the list.
+![image-2023-10-24_16-14-20](https://github.com/Samsung/vscode-extension-tizentv/assets/1733182/cb6058c4-48c9-4c9a-a014-4d0b98648fc0)
+
+### Launch/Debug a "Web App" to the "RTL TV"
+> Please note that, It's the same as the way to launch a web app to "Tizen TV Device".
+
+- Build Signed Package
+![image-2023-10-24_16-18-37](https://github.com/Samsung/vscode-extension-tizentv/assets/1733182/68c4565d-dd38-4ee4-9895-35ba7fae16d6)
+
+- Launch / Debug Application
+![image-2023-10-24_16-19-8](https://github.com/Samsung/vscode-extension-tizentv/assets/1733182/0d5817f5-7997-4c89-9219-261392b28897)
+
+- Debug On TV
+![image-2023-10-24_16-19-41](https://github.com/Samsung/vscode-extension-tizentv/assets/1733182/056d8d92-ec3a-4572-8267-9812e40401fa)
+
+### Launched Web App on RTL TV with a web inspector
+![rtl](https://github.com/Samsung/vscode-extension-tizentv/assets/1733182/c139615a-8074-45d7-a01f-ff50fd9a18f2)
