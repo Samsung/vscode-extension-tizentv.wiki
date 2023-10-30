@@ -27,6 +27,7 @@ Connect to RTL TV using SDB(Smart Development Bridge)
 
 - Select "RTL TV" among the SDB connected devices
 > Please note that, If RTL TV is connected in advance, It will be shown to the list.
+
 ![image-2023-10-24_16-14-20](https://github.com/Samsung/vscode-extension-tizentv/assets/1733182/cb6058c4-48c9-4c9a-a014-4d0b98648fc0)
 
 ### Launch/Debug a "Web App" to the "RTL TV"
