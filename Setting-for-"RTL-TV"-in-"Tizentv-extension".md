@@ -7,6 +7,7 @@ Connect to RTL TV using SDB(Smart Development Bridge)
 
 ## Setting in VS Code
 ### Add "tizentv.portForward" to "settings.json"
+
 > Short cut: ctrl + ,
 > Command Palette: Preferences: Open User Settings (JSON)
 
