@@ -3,3 +3,5 @@
 
 ## Pre Condition
 Connect to RTL TV using SDB(Smart Development Bridge)
+![sdb](https://github.com/Samsung/vscode-extension-tizentv/assets/1733182/2126fb37-79c6-4644-9b46-d02ee710f791)
+
