@@ -34,12 +34,15 @@ Connect to RTL TV using SDB(Smart Development Bridge)
 > Please note that, It's the same as the way to launch a web app to "Tizen TV Device".
 
 - Build Signed Package
+
 ![image-2023-10-24_16-18-37](https://github.com/Samsung/vscode-extension-tizentv/assets/1733182/68c4565d-dd38-4ee4-9895-35ba7fae16d6)
 
 - Launch / Debug Application
+
 ![image-2023-10-24_16-19-8](https://github.com/Samsung/vscode-extension-tizentv/assets/1733182/0d5817f5-7997-4c89-9219-261392b28897)
 
 - Debug On TV
+
 ![image-2023-10-24_16-19-41](https://github.com/Samsung/vscode-extension-tizentv/assets/1733182/056d8d92-ec3a-4572-8267-9812e40401fa)
 
 ### Launched Web App on RTL TV with a web inspector
