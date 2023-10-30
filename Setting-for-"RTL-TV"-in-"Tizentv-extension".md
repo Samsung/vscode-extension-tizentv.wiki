@@ -11,9 +11,11 @@ Connect to RTL TV using SDB(Smart Development Bridge)
 > - Command Palette: Preferences: Open User Settings (JSON)
 
 - Open settings.json
+
 ![image-2023-10-24_15-59-59](https://github.com/Samsung/vscode-extension-tizentv/assets/1733182/e3e0185c-e1aa-48a8-bcc2-50e9bd71352d)
 
 - Add "tizentv.portForward"
+
 ![image-2023-10-24_16-9-4](https://github.com/Samsung/vscode-extension-tizentv/assets/1733182/c8b2fff0-7eda-44ef-ba22-5b06712661b0)
 
 
